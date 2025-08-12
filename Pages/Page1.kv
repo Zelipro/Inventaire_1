@@ -1,0 +1,39 @@
+<Page1>:
+    name:"Page1"
+    FitImage:
+        source:"Inv.jpeg"
+        size_hint:0.95,.95
+    
+    MDCard:
+        size_hint:1,.2
+        pos_hint:{"center_x":.5,"center_y":1}
+        md_bg_color: [1,0,0,1]
+        opacity: 0.8
+        elevation:3
+    
+    MDIconButton:
+        icon:"plus"
+        pos_hint:{"center_x":.95,"center_y":.95}
+        on_release:app.New_Butique(self)
+    
+    MDLabel:
+        text: "Inventaire(La Liste)"
+        bold:True
+        halign:"center"
+        pos_hint:{"center_y":.95}
+    
+    MDIconButton:
+        icon:"menu"
+        pos_hint:{"center_x":.05,"center_y":.95}
+    
+    MDCard:
+        size_hint:.8,.8
+        pos_hint:{"center_x":.5,"center_y":.45}
+        md_bg_color:[1,1,0,1]
+
+        MDScrollView:
+            MDList:
+                id:De_page1
+                    
+                    
+
